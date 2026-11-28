@@ -1,0 +1,12 @@
+{
+  "version": "5.4.0",
+  "apk": "https://github.com/aaronescamilla/entregas-cfe-publico/releases/download/v5.4.0/app-release.apk",
+  "notas": "Archivo de entregas en Excel. Versión de prueba y activación. Actualizaciones desde GitHub.",
+  "obligatoria": false,
+  "servicios": {
+    "version": "2026-11-27",
+    "url": "https://raw.githubusercontent.com/aaronescamilla/entregas-cfe-datos/main/servicios.txt",
+    "reemplazar_geo": false
+  },
+  "activados": []
+}
