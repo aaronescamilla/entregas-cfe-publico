@@ -4,7 +4,7 @@
   "notas": "Archivo de entregas en Excel. Versión de prueba y activación. Actualizaciones desde GitHub.",
   "obligatoria": false,
   "servicios": {
-    "version": "2026-11-27",
+    "version": "2026-11-29",
     "url": "https://raw.githubusercontent.com/aaronescamilla/entregas-cfe-datos/main/servicios.txt",
     "reemplazar_geo": false
   },
