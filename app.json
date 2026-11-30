@@ -1,6 +1,6 @@
 {
   "version": "5.4.2",
-  "apk": "https://github.com/aaronescamilla/entregas-cfe-publico/releases/download/v5.4.2/app-release.apk",
+  "apk": "https://github.com/aaronescamilla/entregas-cfe-publico/releases/download/V5.4.2/app-release.apk",
   "notas": "Archivo de entregas en Excel. Versión de prueba y activación. Actualizaciones desde GitHub.",
   "obligatoria": false,
   "servicios": {
