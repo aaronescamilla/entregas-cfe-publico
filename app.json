@@ -1,12 +1,16 @@
 {
-  "version": "5.4.2",
-  "apk": "https://github.com/aaronescamilla/entregas-cfe-publico/releases/download/V5.4.2/app-release.apk",
-  "notas": "Archivo de entregas en Excel. Versión de prueba y activación. Actualizaciones desde GitHub.",
+  "version": "5.5.0",
+  "apk": "https://github.com/aaronescamilla/entregas-cfe-publico/releases/download/v5.5.0/app-release.apk",
+  "notas": "Base de servicios por agencia. Despues de actualizar, configura tu agencia: Administrador > menu > Agencia y base de servicios.",
   "obligatoria": false,
   "servicios": {
     "version": "2026-11-29",
     "url": "https://raw.githubusercontent.com/aaronescamilla/entregas-cfe-datos/main/servicios.txt",
     "reemplazar_geo": false
+  },
+  "servicios_agencias": {
+    "DN40C": { "version": "2026-11-30", "url": "https://raw.githubusercontent.com/aaronescamilla/entregas-cfe-dn40c/main/servicios.txt", "reemplazar_geo": false, "reemplazar_base": true },
+    "DN40D": { "version": "2026-11-30", "url": "https://raw.githubusercontent.com/aaronescamilla/entregas-cfe-dn40d/main/servicios.txt", "reemplazar_geo": false, "reemplazar_base": true }
   },
   "activados": ["D10E-491B"]
 }
